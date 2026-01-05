@@ -8,5 +8,6 @@ dependencies = [
     "feedparser>=6.0.11",
     "notion-client>=2.3.0",
     "openai>=1.66.3",
+    "python-dotenv>=1.2.1",
     "requests>=2.32.3",
 ]

@@ -1,12 +1,16 @@
+import os
 import time
 import feedparser
 from openai import OpenAI
 from notion_client import Client
 from datetime import datetime, timedelta, timezone
+from dotenv import load_dotenv
 
-NOTION_API_KEY = ""
-NOTION_DATABASE_ID = ""
-OPENAI_API_KEY = ""
+load_dotenv()
+
+NOTION_API_KEY = os.getenv("NOTION_API_KEY")
+NOTION_DATABASE_ID = os.getenv("NOTION_DATABASE_ID")
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 RSS_FEEDS = [
     "https://solana.com/news/feed",
     "https://decrypt.co/feed/tag/solana",
